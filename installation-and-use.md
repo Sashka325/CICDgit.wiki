@@ -1,7 +1,7 @@
 # Установка ListOperationsLib
 
 ## Требования
-- .NET Standard 2.0+ или .NET Core 3.1+/NET 5+
+NET Standard 2.0+ или .NET Core 3.1+/NET 5+
 
 ## Способ 1: Установка через NuGet 
 dotnet add package ListOperationsLib
