@@ -17,9 +17,10 @@ git clone https://github.com/yourusername/ListOperationsLib.git
 <ItemGroup>
   <ProjectReference Include="..\ListOperationsLib\ListOperationsLib.csproj" />
 </ItemGroup>
+```
 
 ## Подключение в коде
 Добавьте using-директиву: 
 ```bash
 using ListOperationsLib;
-
+```
