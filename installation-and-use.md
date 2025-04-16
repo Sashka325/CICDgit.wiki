@@ -10,7 +10,7 @@ dotnet add package ListOperationsLib
 Клонируйте репозиторий:
 ```bash
 git clone https://github.com/yourusername/ListOperationsLib.git
-
+```
 
 ## Добавьте ссылку на проект:
 ```bash
