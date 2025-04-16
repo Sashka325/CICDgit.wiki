@@ -10,9 +10,9 @@ dotnet add package ListOperationsLib
 Клонируйте репозиторий:
 ```bash
 git clone https://github.com/yourusername/ListOperationsLib.git
-```bash
 
-Добавьте ссылку на проект:
+
+## Добавьте ссылку на проект:
 ```bash
 <ItemGroup>
   <ProjectReference Include="..\ListOperationsLib\ListOperationsLib.csproj" />
