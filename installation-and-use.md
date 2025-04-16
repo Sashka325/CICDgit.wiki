@@ -12,14 +12,14 @@ dotnet add package ListOperationsLib
 git clone https://github.com/yourusername/ListOperationsLib.git
 ```
 
-## Добавьте ссылку на проект:
+Добавьте ссылку на проект:
 ```bash
 <ItemGroup>
   <ProjectReference Include="..\ListOperationsLib\ListOperationsLib.csproj" />
 </ItemGroup>
 ```
 
-## Подключение в коде
+Подключение в коде
 Добавьте using-директиву: 
 ```bash
 using ListOperationsLib;
