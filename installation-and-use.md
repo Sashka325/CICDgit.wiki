@@ -19,7 +19,7 @@ git clone https://github.com/yourusername/ListOperationsLib.git
 </ItemGroup>
 ```
 
-Подключение в коде
+## Подключение в коде
 Добавьте using-директиву: 
 ```bash
 using ListOperationsLib;
