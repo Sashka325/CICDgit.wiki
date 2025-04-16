@@ -3,7 +3,7 @@
 ## Требования
 - .NET Standard 2.0+ или .NET Core 3.1+/NET 5+
 
-## Способ 1: Установка через NuGet (рекомендуется)
+## Способ 1: Установка через NuGet 
 
 ```bash
 dotnet add package ListOperationsLib
